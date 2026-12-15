@@ -93,6 +93,13 @@
     ]
   },
   {
+    "name": "Dracula",
+    "slug": "dracula",
+    "roles": [
+      "vanguard"
+    ]
+  },
+  {
     "name": "Elsa Bloodstone",
     "slug": "elsa-bloodstone",
     "roles": [
